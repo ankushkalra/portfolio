@@ -4,6 +4,7 @@
   "private": true,
   "source": "public/index.html",
   "dependencies": {
+    "@tanstack/react-query": "^5.108.2",
     "attractive-design-tokens": "^0.2.9",
     "browserslist": "^4.28.8",
     "dotenv": "^10.0.0",
