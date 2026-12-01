@@ -1,0 +1,10 @@
+.section-heading {
+  text-decoration: underline;
+}
+
+@keyframes headingReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

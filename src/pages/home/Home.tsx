@@ -1,6 +1,7 @@
 import styles from "~/src/App.module.css";
 import Hero from "~/src/components/Hero/Hero";
 import { MobileCard } from "~/src/components/ui/MobileCard/MobileCard";
+import ResponsiveList from "~/src/components/ui/ResponsiveList/ResponsiveList";
 
 function Home() {
   return (
@@ -9,7 +10,7 @@ function Home() {
       <section className={styles["App-header"]}></section>
       <section className={styles["skills-section"]}>
         <h2>What I build</h2>
-        <ul className={styles["responsive-list"]}>
+        <ResponsiveList>
           <MobileCard
             title="Product Engineering"
             skills={["React", "Next.js", "TypeScript", "GraphQL"]}
@@ -25,7 +26,7 @@ function Home() {
             skills={["APIs", "Architecture", "Performance", "Cloud"]}
             href="/projects"
           />
-        </ul>
+        </ResponsiveList>
       </section>
     </div>
   );

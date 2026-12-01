@@ -1,11 +1,12 @@
 import React from "react";
 import { Note } from "~/src/types/notes";
+import Card from "../ui/Card/Card";
 
 const Note: React.FC<{ note: Note }> = ({ note }) => {
   return (
-    <div>
+    <Card>
       <p>{note.content}</p>
-    </div>
+    </Card>
   );
 };
 
