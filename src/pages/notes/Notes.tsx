@@ -1,58 +1,63 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { fetchNotes } from "~/src/api/notesApi";
 import Note from "~/src/components/Note/Note";
 import SectionHeading from "~/src/components/ui/SectionHeading/SectionHeading";
-import ResponsiveList from "~/src/components/ui/ResponsiveList/ResponsiveList";
-import { useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { Note as NoteT } from "~/src/types/notes";
+import { useLoadMore } from "./LoadMore";
 
 const PAGE_SIZE = 10;
 
 const Notes: React.FC = () => {
   const [page, setPage] = useState(1);
   const [notes, setNotes] = useState<NoteT[]>([]);
-  const bottomTriggerRef = useRef(null);
 
-  const { data, isFetching } = useQuery({
-    queryKey: ["notes", page],
-    queryFn: () => fetchNotes(page),
-  });
-
-  useEffect(() => {
-    if (data) {
-      setNotes((prev) => {
-        const existingIds = new Set(prev.map((item) => item.id));
-        const newItems = data.filter((item) => !existingIds.has(item.id));
-        return [...prev, ...newItems];
-      });
-    }
-  }, [data]);
-
-  const hasMore = data ? data.length === PAGE_SIZE : true;
-
-  useEffect(() => {
-    const target = bottomTriggerRef.current;
-    if (!target || !hasMore) return;
-
-    const observer = new IntersectionObserver((entries) => {
-      if (entries[0].isIntersecting && !isFetching) {
-        setPage((prevPage) => prevPage + 1);
-      }
+  const { data, isPending, isError, error, isFetching, isPlaceholderData } =
+    useQuery({
+      queryKey: ["notes", page],
+      queryFn: () => fetchNotes(page),
+      placeholderData: keepPreviousData,
     });
 
-    observer.observe(target);
+  useEffect(() => {
+    if (!data || isPlaceholderData) return;
 
-    return () => observer.disconnect();
-  }, [hasMore, isFetching]);
+    setNotes((prev) => {
+      if (page === 1) return data;
+      const existingIds = new Set(prev.map((item) => item.id));
+      const newItems = data.filter((item) => !existingIds.has(item.id));
+      return [...prev, ...newItems];
+    });
+  }, [data, isPlaceholderData, page]);
+
+  const hasNextPage = Boolean(data && data.length >= PAGE_SIZE);
+  const isFetchingNextPage = isFetching && page > 1;
+
+  const fetchNextPage = useCallback(() => {
+    if (!isFetching && !isPlaceholderData && hasNextPage) {
+      setPage((prev) => prev + 1);
+    }
+  }, [isFetching, isPlaceholderData, hasNextPage]);
+
+  const sentinelRef = useLoadMore({
+    onIntersect: fetchNextPage,
+    enabled: hasNextPage && !isFetching && !isPlaceholderData,
+    rootMargin: "200px",
+  });
+
+  if (isPending) return <p>Loading...</p>;
+  if (isError && notes.length === 0) return <p>Error: {error.message}</p>;
 
   return (
     <div>
       <SectionHeading>Notes</SectionHeading>
-      <ResponsiveList>
+      <div style={{ gap: 10 }}>
         {notes.map((note) => (
           <Note key={note.id} note={note} />
         ))}
-      </ResponsiveList>
+        {hasNextPage && <div ref={sentinelRef} aria-hidden="true" />}
+        {isFetchingNextPage && <p>Loding more...</p>}
+      </div>
     </div>
   );
 };
