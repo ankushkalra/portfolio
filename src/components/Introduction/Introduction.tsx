@@ -29,7 +29,7 @@ const Introduction: React.FC<object> = () => {
             <LinkedIn />
           </SocialItem>
           <SocialItem
-            link={"https://www.github.com/ankushkalra"}
+            link={"https://api-origin.ankushkalra.com/resume"}
             title="Resume"
           >
             <Document />
