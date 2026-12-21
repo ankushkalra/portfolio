@@ -35,9 +35,9 @@ const Notes: React.FC = () => {
 
   const fetchNextPage = useCallback(() => {
     if (!isFetching && !isPlaceholderData && hasNextPage) {
-      setPage((prev) => prev + 1);
+      setPage(page + 1);
     }
-  }, [isFetching, isPlaceholderData, hasNextPage]);
+  }, [isFetching, isPlaceholderData, hasNextPage, page]);
 
   const sentinelRef = useLoadMore({
     onIntersect: fetchNextPage,
