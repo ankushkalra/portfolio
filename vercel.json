@@ -1,15 +1,15 @@
 {
   "rewrites": [
     {
-      "source": "/ph/static/:path(.*)"
+      "source": "/ph/static/:path(.*)",
       "destination": "https://us-assets.i.posthog.com/static/:path"
     },
     {
-      "source": "/ph/array/:path(.*)"
+      "source": "/ph/array/:path(.*)",
       "destination": "https://us-assets.i.posthog.com/array/:path"
     },
     {
-      "source": "/ph/:path(.*)"
+      "source": "/ph/:path(.*)",
       "destination": "https://us-assets.i.posthog.com/:path"
     },
     {
