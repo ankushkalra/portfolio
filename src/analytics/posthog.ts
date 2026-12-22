@@ -1,6 +1,8 @@
 import posthog from "posthog-js";
 
 const APP_ENV = process.env.APP_ENV || "development";
+const IS_DEV = APP_ENV === "development";
+const PROXY_PATH = "/ph";
 
 export function initAnalytics() {
   const key = process.env.POSTHOG_KEY;
@@ -10,7 +12,8 @@ export function initAnalytics() {
   }
 
   posthog.init(key, {
-    api_host: process.env.POSTHOG_HOST,
+    api_host: IS_DEV ? process.env.POSTHOG_HOST : PROXY_PATH,
+    ui_host: process.env.POSTHOG_UI_HOST,
     defaults: "2026-01-30",
     person_profiles: "identified_only",
     loaded: (ph) => {
