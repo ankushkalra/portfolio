@@ -4,6 +4,7 @@ import LinkedIn from "jsx:~/src/images/linkedin-negative.svg";
 import Document from "jsx:~/src/images/attachment-negative.svg";
 import Github from "jsx:~/src/images/github-negative.svg";
 import SocialItem from "~/src/components/SocialItem/SocialItem";
+import { track, EVENTS } from "~/src/analytics/track";
 
 const Introduction: React.FC<object> = () => {
   return (
@@ -23,18 +24,23 @@ const Introduction: React.FC<object> = () => {
         <p className={styles.title}>Senior Software Engineer</p>
         <div className={styles["social-items-grid"]}>
           <SocialItem
+            onClick={() => track(EVENTS.LINKEDIN_CLICKED, { location: "hero" })}
             link={"https://www.linkedin.com/in/ankushkalra"}
             title="LinkedIn"
           >
             <LinkedIn />
           </SocialItem>
           <SocialItem
+            onClick={() =>
+              track(EVENTS.RESUME_DOWNLOADED, { location: "hero" })
+            }
             link={"https://api-origin.ankushkalra.com/resume"}
             title="Resume"
           >
             <Document />
           </SocialItem>
           <SocialItem
+            onClick={() => track(EVENTS.GITHUB_CLICKED, { location: "hero" })}
             link={"https://www.github.com/ankushkalra"}
             title="Github"
           >
