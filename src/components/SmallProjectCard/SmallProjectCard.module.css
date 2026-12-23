@@ -32,9 +32,13 @@
 
 .layout {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 1fr;
   gap: 16px;
   flex: 1;
+
+  @media (--breakpoint-sm) {
+    grid-template-columns: 200px 1fr;
+  }
 }
 
 .content {

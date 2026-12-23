@@ -1,6 +1,10 @@
 .section {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 1fr;
+
+  @media (--breakpoint-sm) {
+    grid-template-columns: 300px 1fr;
+  }
 }
 
 .projects {
