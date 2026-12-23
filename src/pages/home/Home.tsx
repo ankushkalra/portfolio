@@ -1,3 +1,4 @@
+import ContactSection from "~/src/components/ContactSection/ContactSection";
 import ExperienceSection from "~/src/components/ExperienceSection/ExperienceSection";
 import Hero from "~/src/components/Hero/Hero";
 import ProjectsSection from "~/src/components/ProjectsSection/ProjectsSection";
@@ -11,6 +12,7 @@ function Home() {
       <Hero />
       <ProjectsSection projects={projects} />
       <ExperienceSection />
+      <ContactSection />
       {/* <section className={styles["skills-section"]}> */}
       {/*   <h2>What I build</h2> */}
       {/*   <ResponsiveList> */}
