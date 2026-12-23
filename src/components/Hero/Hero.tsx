@@ -1,12 +1,12 @@
 import Artwork from "../Artwork/Artwork";
 import Introduction from "../Introduction/Introduction";
-import styles from "./Hero.module.css";
+import Section from "../ui/Section/Section";
 
 export default function Hero() {
   return (
-    <section className={styles.hero}>
+    <Section>
       <Artwork />
       <Introduction />
-    </section>
+    </Section>
   );
 }

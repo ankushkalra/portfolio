@@ -1,13 +1,14 @@
-import styles from "~/src/App.module.css";
 import Hero from "~/src/components/Hero/Hero";
+import ProjectsSection from "~/src/components/ProjectsSection/ProjectsSection";
+import projects from "~/src/data/projects.json";
 // import { MobileCard } from "~/src/components/ui/MobileCard/MobileCard";
 // import ResponsiveList from "~/src/components/ui/ResponsiveList/ResponsiveList";
 
 function Home() {
   return (
-    <div className={styles.App}>
+    <div>
       <Hero />
-      {/* <section className={styles["App-header"]}></section> */}
+      <ProjectsSection projects={projects} />
       {/* <section className={styles["skills-section"]}> */}
       {/*   <h2>What I build</h2> */}
       {/*   <ResponsiveList> */}

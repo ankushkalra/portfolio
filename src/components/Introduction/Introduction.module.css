@@ -26,4 +26,5 @@
   grid-template-columns: repeat(3, var(--spacing-extra-large));
   gap: var(--spacing-small);
   justify-content: space-around;
+  margin-bottom: 20px;
 }

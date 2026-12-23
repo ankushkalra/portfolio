@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "EPAM Systems",
+    "role": "Senior Software Engineer (Frontend / React)",
+    "duration": "Jun 2023 - Present",
+    "image": null,
+    "description": "Senior Software Engineer building enterprise frontend applications for clients including Uber, Atlassian, and LSEG. The work spans AI training and data collection platforms, content management, employee onboarding, and evaluation tooling for AI-powered financial document extraction. Responsibilities cover frontend architecture, state management, performance, accessibility, testing, Backend-for-Frontend and API development, and production support.",
+    "short_description": "Building enterprise React applications for Uber, Atlassian, and LSEG across AI training, employee onboarding, and financial document evaluation, including Uber platforms serving 88K+ monthly users.",
+    "mini_description": "Enterprise React platforms for Uber, Atlassian, and LSEG across AI, onboarding, and data extraction.",
+    "stats": [
+      { "value": "88K+", "label": "monthly users" },
+      { "value": "600K+", "label": "monthly tasks" },
+      { "value": "15%", "label": "faster performance" },
+      { "value": "20%", "label": "fewer UI defects" }
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "Zustand",
+      "GraphQL",
+      "Node.js",
+      "FastAPI",
+      "Playwright"
+    ],
+    "bullet_points": [
+      "Engineered high-performance, data-intensive frontend systems for Uber AI Solutions, supporting 88K+ monthly active users and 600K+ monthly tasks across AI training project creation, review, and rework workflows.",
+      "Owned frontend architecture and state management for complex, high-concurrency workflows, building reusable components and maintaining responsive UX under frequent data updates.",
+      "Improved frontend performance by 15% (page load time, TTI, interaction latency) using code splitting, memoization, virtualized lists, and optimized API consumption.",
+      "Reduced production UI defects by 20% through Playwright tests, frontend validation, and robust error handling.",
+      "Built and maintained Backend-for-Frontend services with Node.js and Express.js for Uber, and extended Python/FastAPI APIs and business logic for LSEG.",
+      "Developed role-based experiences in Atlassian's Ignite onboarding platform for Campers, Coaches, Hiring Managers, and Admins, and automated offline workshop workflows to significantly reduce manual effort for Revenue teams.",
+      "Built a hierarchical management dashboard with recursive reporting-chain visualization, giving end-to-end visibility into employee participation and workshop performance.",
+      "Implemented document labeling, evaluation, and reporting workflows for LSEG's Extraction Evaluation and Labeling Tool, including status-based filtering and document- and field-level accuracy breakdowns.",
+      "Improved validation and error handling in the LSEG tool, enabling users to identify failed documents, correct issues, and re-upload them independently.",
+      "Modernized Atlassian's application UI using RovoDev AI and the Atlassian Design System, and used GitHub Copilot and custom AI agents at LSEG to streamline development, code reviews, and task planning.",
+      "Provided on-call production support using PagerDuty, maintaining incident runbooks, resolving critical issues within SLA, and driving root-cause fixes.",
+      "Applied accessibility best practices (semantic HTML, keyboard navigation, ARIA patterns) to improve inclusivity and cross-device user experience.",
+      "Mentored junior engineers, gave constructive code reviews, and collaborated with product, design, and backend teams in Agile/Scrum delivery."
+    ],
+    "skills": [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Zustand",
+      "GraphQL",
+      "Relay",
+      "REST APIs",
+      "Progressive Web App (PWA)",
+      "Vite",
+      "Jest",
+      "React Testing Library",
+      "Playwright",
+      "Node.js",
+      "Express.js",
+      "Backend-for-Frontend (BFF)",
+      "Python",
+      "FastAPI",
+      "GitLab CI/CD",
+      "Atlassian Design System",
+      "GitHub Copilot",
+      "RovoDev",
+      "Frontend Architecture",
+      "Performance Optimization",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Publicis Sapient",
+    "role": "Senior Associate XE (React)",
+    "duration": "Jun 2022 - Jun 2023",
+    "image": null,
+    "description": "Senior Associate XE (React) working on Unilever's Direct Digital Marketing (DDM) platform, which supports 1,500+ brand-market combinations. Built scalable interfaces for data collection and for email and SMS campaign management, refactored legacy code to modern React patterns, and integrated backend and third-party APIs for reliable data flow.",
+    "short_description": "Built React and Redux applications for Unilever's Direct Digital Marketing platform, covering data collection and email and SMS campaigns across 1,500+ brand-market combinations.",
+    "mini_description": "React and Redux development for Unilever's digital marketing platform.",
+    "stats": [
+      { "value": "1,500+", "label": "brand-market combinations" },
+      { "value": "20%", "label": "fewer UI defects" }
+    ],
+    "tags": [
+      "React",
+      "Redux",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "bullet_points": [
+      "Developed React and Redux applications for Unilever's Direct Digital Marketing platform, supporting 1,500+ brand-market combinations.",
+      "Built scalable UIs for data collection and email and SMS campaign management, handling complex forms and validations.",
+      "Refactored legacy frontend code to modern React patterns, improving maintainability and reducing UI defects by 20%.",
+      "Integrated frontend applications with backend and third-party APIs, ensuring reliable, real-time data flow across campaign workflows."
+    ],
+    "skills": [
+      "React.js",
+      "Redux",
+      "TypeScript",
+      "React Testing Library",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "API Integration",
+      "Form Validation",
+      "Code Refactoring"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Freelance",
+    "role": "Independent Frontend Engineer",
+    "duration": "Dec 2021 - Jun 2022",
+    "image": null,
+    "description": "Independent Frontend Engineer building and shipping production Next.js and React applications for external clients. Implemented predictable state management with Redux and developed complex workflows for an HR management system, integrating GraphQL APIs and optimizing client-side data handling.",
+    "short_description": "Shipped production Next.js and React applications for external clients, including complex workflows for an HR management system.",
+    "mini_description": "Production Next.js and React applications for external clients.",
+    "stats": [],
+    "tags": ["React", "Next.js", "Redux", "GraphQL"],
+    "bullet_points": [
+      "Built and shipped production Next.js and React applications for external clients.",
+      "Implemented predictable state management using Redux.",
+      "Developed and enhanced complex UI workflows for an HR management system.",
+      "Integrated GraphQL APIs and optimized client-side data handling."
+    ],
+    "skills": [
+      "React.js",
+      "Next.js",
+      "Redux",
+      "GraphQL",
+      "State Management",
+      "API Integration"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Exzeo Software Pvt. Ltd.",
+    "role": "JavaScript Developer",
+    "duration": "Jun 2019 - Dec 2021",
+    "image": null,
+    "description": "JavaScript Developer working across the stack on Next.js, React, and Redux applications and Node.js microservices. Designed REST APIs, MongoDB data models, authentication, and session handling, and improved reliability through unit and integration testing.",
+    "short_description": "Full-stack JavaScript development with Next.js and React frontends and Node.js, Express.js, and MongoDB microservices.",
+    "mini_description": "React and Next.js applications backed by Node.js microservices.",
+    "stats": [],
+    "tags": [
+      "React",
+      "Next.js",
+      "Redux",
+      "Node.js",
+      "MongoDB",
+      "Docker",
+      "AWS"
+    ],
+    "bullet_points": [
+      "Maintained and enhanced Next.js, React, and Redux applications, delivering new features and improving performance.",
+      "Developed Node.js microservices using Express.js and MongoDB in a microservice-based architecture.",
+      "Designed REST APIs, Mongoose data models, authentication, and session handling for these services.",
+      "Improved application reliability by writing unit and integration tests with Jest, Mocha, and Chai."
+    ],
+    "skills": [
+      "Next.js",
+      "React.js",
+      "Redux",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs",
+      "Microservices",
+      "Authentication",
+      "Jest",
+      "Mocha",
+      "Chai",
+      "Docker",
+      "AWS"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Daffodil Software Pvt. Ltd.",
+    "role": "React Developer",
+    "duration": "Aug 2017 - Jun 2019",
+    "image": null,
+    "description": "React Developer building responsive web and mobile applications with React and React Native, along with Node.js REST and GraphQL APIs. Work included CalcificAid, an educational app for Mount Sinai Hospital, an event-driven email automation service on AWS, and reusable components shared across projects.",
+    "short_description": "Built web and mobile applications with React and React Native, including CalcificAid for Mount Sinai Hospital, plus Node.js APIs and AWS email automation.",
+    "mini_description": "React and React Native apps with Node.js APIs and AWS services.",
+    "stats": [],
+    "tags": ["React", "React Native", "Redux", "Node.js", "GraphQL", "AWS"],
+    "bullet_points": [
+      "Developed React and React Native UIs, converting designs into responsive, production-ready web and mobile apps.",
+      "Built reusable components to accelerate development across projects.",
+      "Developed CalcificAid, a cross-platform React Native educational application for Mount Sinai Hospital.",
+      "Developed and maintained Node.js REST and GraphQL APIs for efficient data access by frontend applications.",
+      "Built an event-driven email automation service using AWS SES and SNS to send personalized follow-ups based on email opens and user interactions.",
+      "Resolved cross-browser compatibility issues to ensure a consistent experience on Chrome, Safari, Firefox, and Edge."
+    ],
+    "skills": [
+      "React.js",
+      "React Native",
+      "Redux",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "GraphQL",
+      "REST APIs",
+      "AWS SES",
+      "AWS SNS",
+      "Responsive Design",
+      "Cross-Browser Compatibility"
+    ]
+  }
+]
