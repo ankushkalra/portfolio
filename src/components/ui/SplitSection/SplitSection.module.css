@@ -1,0 +1,12 @@
+.section {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @media (--breakpoint-sm) {
+    grid-template-columns: 300px minmax(0, 1000px);
+  }
+}
+
+.title {
+  font-size: 1.5rem;
+}

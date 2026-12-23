@@ -3,18 +3,18 @@ import styles from "./ExperienceSection.module.css";
 import Section from "~/src/components/ui/Section/Section";
 import ExperienceCard from "~/src/components/ExperienceCard/ExperienceCard";
 import experiences from "~/src/data/experience.json";
+import SplitSection from "../ui/SplitSection/SplitSection";
 
 const ExperienceSection: React.FC = () => {
   return (
     <Section>
-      <div className={styles.section}>
-        <h2>Experiences</h2>
+      <SplitSection title="Experience">
         <div className={styles.projects}>
           {experiences.slice(0, 3).map((experience) => (
             <ExperienceCard key={experience.id} experience={experience} />
           ))}
         </div>
-      </div>
+      </SplitSection>
     </Section>
   );
 };

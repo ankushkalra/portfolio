@@ -1,4 +1,4 @@
-section {
+.section {
   min-height: calc(100svh - 20px);
   display: flex;
   flex-direction: column;

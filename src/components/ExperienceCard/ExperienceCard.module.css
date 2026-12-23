@@ -57,6 +57,13 @@
   align-items: center;
 }
 
+.duration {
+  font-size: 1rem;
+  color: darkgray;
+  margin: 0;
+  text-align: left;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .arrow {
     transition: none;
