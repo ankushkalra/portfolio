@@ -1,8 +1,15 @@
-import React, { PropsWithChildren } from "react";
+import React from "react";
 import styles from "./Button.module.css";
 
-const Button: React.FC<PropsWithChildren> = ({ children }) => {
-  return <button className={styles.button}>{children}</button>;
+const Button: React.FC<React.ComponentPropsWithoutRef<"button">> = ({
+  children,
+  ...props
+}) => {
+  return (
+    <button className={styles.button} {...props}>
+      {children}
+    </button>
+  );
 };
 
 export default Button;

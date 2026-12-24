@@ -1,14 +1,14 @@
-.section {
-  display: grid;
-  grid-template-columns: 1fr;
-
-  @media (--breakpoint-sm) {
-    grid-template-columns: 300px minmax(0, 1000px);
-  }
-}
-
 .projects {
   display: grid;
   grid-template-columns: 1fr;
   gap: 10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.email-link {
+  color: white;
 }
