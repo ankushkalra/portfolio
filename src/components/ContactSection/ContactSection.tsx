@@ -11,7 +11,7 @@ const ContactSection: React.FC = () => {
     <Section>
       <SplitSection title="Get in Touch">
         <div className={styles.projects}>
-          <h2>
+          <h2 className={styles.heading}>
             Email:{" "}
             <a
               className={styles["email-link"]}
@@ -21,17 +21,35 @@ const ContactSection: React.FC = () => {
             </a>
           </h2>
           <form className={styles["contact-form"]} action={action}>
-            <h2>
+            <h2 className={styles.heading}>
               If you have any inquiries or just want to say hi, please use the
               contact form!
             </h2>
-            <Input label="Name" name="name" type="text" defaultValue="" />
-            <Input label="Message" name="message" type="text" defaultValue="" />
+            <Input
+              label="Name"
+              name="name"
+              type="text"
+              autoComplete="name"
+              defaultValue=""
+            />
+            <Input
+              label="Email"
+              name="email"
+              type="text"
+              autoComplete="email"
+              defaultValue=""
+            />
+            <Input
+              label="Message"
+              name="message"
+              type="textarea"
+              defaultValue=""
+            />
             <Button type="submit">Send</Button>
             {isPending && <span>Loading...</span>}
-            {data?.error && <span style={{ color: "red" }}>{data?.error}</span>}
+            {data?.error && <span className={styles.error}>{data?.error}</span>}
             {data?.message && (
-              <span style={{ color: "green" }}>{data?.message}</span>
+              <span className={styles.success}>{data?.message}</span>
             )}
           </form>
         </div>
@@ -42,10 +60,11 @@ const ContactSection: React.FC = () => {
 
 async function saveUser(previousState: unknown, formData: FormData) {
   const name = formData.get("name");
+  const email = formData.get("email");
   const message = formData.get("message");
 
-  if (name === "" || message === "") {
-    return { error: "please fill both field to submit" };
+  if (name === "" || message === "" || email === "") {
+    return { error: "please fill all field to submit" };
   }
 
   return {

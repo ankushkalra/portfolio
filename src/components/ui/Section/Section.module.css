@@ -1,5 +1,7 @@
 .section {
+  max-height: calc(100svh - 20px);
   min-height: calc(100svh - 20px);
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-around;

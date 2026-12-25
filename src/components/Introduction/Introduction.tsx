@@ -9,14 +9,7 @@ import { track, EVENTS } from "~/src/analytics/track";
 const Introduction: React.FC<object> = () => {
   return (
     <>
-      <p
-        style={{
-          color: "white",
-          fontSize: "var(--font-size-extra-large)",
-          fontStyle: "italic",
-          fontFamily: "serif",
-        }}
-      >
+      <p className={styles.quote}>
         Behind every great user experience is a disciplined engineering system
       </p>
       <div>

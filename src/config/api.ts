@@ -5,3 +5,7 @@ export const getApiBaseUrl = () => {
 export const getNotesApiBaseUrl = () => {
   return getApiBaseUrl() + "/notes";
 };
+
+export const getContactFormsApiBaseUrl = () => {
+  return getApiBaseUrl() + "/contact-forms";
+};

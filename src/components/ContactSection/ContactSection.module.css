@@ -4,11 +4,65 @@
   gap: 10px;
 }
 
+.heading {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #b4b4be;
+
+  a {
+    color: #8ab4ff;
+  }
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 560px;
+
+  input,
+  textarea {
+    box-sizing: border-box;
+    width: 100%;
+    font-size: 16px;
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    background: #1c1c21;
+    color: #f2f2f3;
+    border: 1px solid #6b6b76;
+    border-radius: 8px;
+  }
+
+  :is(input, textarea, button, a):focus-visible {
+    outline: 1px solid #8ab4ff;
+    outline-offset: 0;
+    border-color: #8ab4ff;
+  }
+
+  button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #8ab4ff;
+    color: #0b1220;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
 }
 
 .email-link {
   color: white;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.success {
+  color: #5fd08a;
+  font-size: 14px;
 }

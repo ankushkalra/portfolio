@@ -2,6 +2,18 @@
   color: rgba(255, 255, 255, 0.87);
   animation: slide-down 1.7s cubic-bezier(0.23, 1, 0.32, 1) both;
   margin: var(--spacing-extra-small);
+  text-align: center;
+  font-size: 16px;
+  margin: 10px;
+}
+
+.quote {
+  color: white;
+  font-size: var(--font-size-extra-large);
+  font-style: italic;
+  font-family: serif;
+  text-align: center;
+  margin: 10px;
 }
 
 .gradientText {
