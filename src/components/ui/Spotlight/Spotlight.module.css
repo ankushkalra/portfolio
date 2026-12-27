@@ -1,0 +1,20 @@
+.spotlight {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  transition-property: color, background-color, border-color,
+    text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter,
+    backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+  background: radial-gradient(600px at var(--x, 50%) var(--y, 50%),
+      rgba(29, 78, 216, 0.15),
+      transparent 80%);
+}
+
+@media (min-width: 1024px) {
+  .spotlight {
+    position: absolute;
+  }
+}

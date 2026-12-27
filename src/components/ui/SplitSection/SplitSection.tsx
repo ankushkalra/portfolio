@@ -6,10 +6,10 @@ const SplitSection: React.FC<PropsWithChildren<{ title: string }>> = ({
   children,
 }) => {
   return (
-    <section className={styles.section}>
+    <div className={styles.section}>
       <h2 className={styles.title}>{title}</h2>
       {children}
-    </section>
+    </div>
   );
 };
 

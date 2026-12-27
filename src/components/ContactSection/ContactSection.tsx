@@ -26,21 +26,21 @@ const ContactSection: React.FC = () => {
               contact form!
             </h2>
             <Input
-              label="Name"
+              label="Name *"
               name="name"
               type="text"
               autoComplete="name"
               defaultValue=""
             />
             <Input
-              label="Email"
+              label="Email *"
               name="email"
               type="text"
               autoComplete="email"
               defaultValue=""
             />
             <Input
-              label="Message"
+              label="Message *"
               name="message"
               type="textarea"
               defaultValue=""
@@ -64,7 +64,7 @@ async function saveUser(previousState: unknown, formData: FormData) {
   const message = formData.get("message");
 
   if (name === "" || message === "" || email === "") {
-    return { error: "please fill all field to submit" };
+    return { error: "Please fill all the required field to submit" };
   }
 
   return {

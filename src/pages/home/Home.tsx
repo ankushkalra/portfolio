@@ -2,6 +2,7 @@ import ContactSection from "~/src/components/ContactSection/ContactSection";
 import ExperienceSection from "~/src/components/ExperienceSection/ExperienceSection";
 import Hero from "~/src/components/Hero/Hero";
 import ProjectsSection from "~/src/components/ProjectsSection/ProjectsSection";
+import Spotlight from "~/src/components/ui/Spotlight/Spotlight";
 import projects from "~/src/data/projects.json";
 // import { MobileCard } from "~/src/components/ui/MobileCard/MobileCard";
 // import ResponsiveList from "~/src/components/ui/ResponsiveList/ResponsiveList";
@@ -9,9 +10,10 @@ import projects from "~/src/data/projects.json";
 function Home() {
   return (
     <div>
+      <Spotlight />
       <Hero />
-      <ProjectsSection projects={projects} />
       <ExperienceSection />
+      <ProjectsSection projects={projects} />
       <ContactSection />
       {/* <section className={styles["skills-section"]}> */}
       {/*   <h2>What I build</h2> */}

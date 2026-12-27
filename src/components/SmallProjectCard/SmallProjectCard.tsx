@@ -1,6 +1,7 @@
 import { Project } from "~/src/types/project";
 import styles from "./SmallProjectCard.module.css";
 import Card from "~/src/components/ui/Card/Card";
+import Tags from "../Tags/Tags";
 
 interface SmallProjectCardProps {
   project: Project;
@@ -25,15 +26,7 @@ export default function SmallProjectCard({ project }: SmallProjectCardProps) {
           </h2>
           <p className={styles.description}>{short_description}</p>
 
-          {tags && (
-            <ul className={styles.tags}>
-              {tags.map((tag) => (
-                <li key={tag} className={styles.tag}>
-                  {tag}
-                </li>
-              ))}
-            </ul>
-          )}
+          {tags && <Tags tags={tags} />}
         </div>
       </div>
     </Card>
