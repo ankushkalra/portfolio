@@ -8,11 +8,8 @@ import { track, EVENTS } from "~/src/analytics/track";
 
 const Introduction: React.FC<object> = () => {
   return (
-    <>
-      <p className={styles.quote}>
-        Behind every great user experience is a disciplined engineering system
-      </p>
-      <div>
+    <div className={styles.layout}>
+      <div className={styles.left}>
         <p className={`${styles.title} ${styles.gradientText}`}>Ankush Kalra</p>
         <p className={styles.title}>Senior Software Engineer</p>
         <div className={styles["social-items-grid"]}>
@@ -41,7 +38,35 @@ const Introduction: React.FC<object> = () => {
           </SocialItem>
         </div>
       </div>
-    </>
+      <div className={styles.about}>
+        <p>
+          Hi there! I'm Ankush, and I like turning complex workflows into
+          experiences that feel simple. I'm a frontend engineer with 9 years of
+          experience building{" "}
+          <b>
+            high-traffic, data-intensive products with React, TypeScript and
+            Node.js
+          </b>
+          . I care a lot about{" "}
+          <b>performance, clean state management and testing</b> the things that
+          keep a product fast and reliable as it grows.
+        </p>
+        <p>
+          Currently, I'm a <b>Senior Software Engineer at EPAM Systems</b>,
+          where I've built the frontend for Uber's <b>AI training platform</b>,
+          used by over <b>88,000 people every month</b>. I own
+          <b>frontend architecture</b> for its complex workflows, partner with
+          product managers and designers, and mentor junior engineers. I'm also
+          a <b>Claude Certified Architect</b>, and I'm exploring LLM-powered
+          interfaces and agent workflows with LangChain and LangGraph.
+        </p>
+        <p>
+          In my spare time, you can usually find me tinkering with my dev
+          environment, from dotfiles to a <b>Neovim colorscheme</b>, or digging
+          into how build tools work under the hood.
+        </p>
+      </div>
+    </div>
   );
 };
 

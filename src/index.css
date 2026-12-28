@@ -10,7 +10,6 @@ body {
   min-height: 100vh;
   background: var(--color-bg);
   flex-direction: column;
-  font-size: 62.5%;
   color: var(--color-text-primary);
   display: flex;
   align-items: center;

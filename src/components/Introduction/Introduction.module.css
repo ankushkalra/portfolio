@@ -1,3 +1,26 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @media (--breakpoint-sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about {
+  p {
+    color: lightgray;
+    line-height: 1.5;
+  }
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 .title {
   color: rgba(255, 255, 255, 0.87);
   animation: slide-down 1.7s cubic-bezier(0.23, 1, 0.32, 1) both;
@@ -37,6 +60,5 @@
   display: grid;
   grid-template-columns: repeat(3, var(--spacing-extra-large));
   gap: var(--spacing-small);
-  justify-content: space-around;
   margin-bottom: 20px;
 }
