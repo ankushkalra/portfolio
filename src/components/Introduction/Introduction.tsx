@@ -3,6 +3,7 @@ import styles from "./Introduction.module.css";
 import LinkedIn from "jsx:~/src/images/linkedin-negative.svg";
 import Document from "jsx:~/src/images/attachment-negative.svg";
 import Github from "jsx:~/src/images/github-negative.svg";
+import Gmail from "jsx:~/src/images/gmail-negative.svg";
 import SocialItem from "~/src/components/SocialItem/SocialItem";
 import { track, EVENTS } from "~/src/analytics/track";
 
@@ -10,8 +11,12 @@ const Introduction: React.FC<object> = () => {
   return (
     <div className={styles.layout}>
       <div className={styles.left}>
-        <p className={`${styles.title} ${styles.gradientText}`}>Ankush Kalra</p>
-        <p className={styles.title}>Senior Software Engineer</p>
+        <div>
+          <p className={`${styles.title} ${styles.gradientText}`}>
+            Ankush Kalra
+          </p>
+          <p className={styles.title}>Senior Software Engineer</p>
+        </div>
         <div className={styles["social-items-grid"]}>
           <SocialItem
             onClick={() => track(EVENTS.LINKEDIN_CLICKED, { location: "hero" })}
@@ -19,6 +24,20 @@ const Introduction: React.FC<object> = () => {
             title="LinkedIn"
           >
             <LinkedIn />
+          </SocialItem>
+          <SocialItem
+            onClick={() => track(EVENTS.GITHUB_CLICKED, { location: "hero" })}
+            link={"https://www.github.com/ankushkalra"}
+            title="Github"
+          >
+            <Github />
+          </SocialItem>
+          <SocialItem
+            onClick={() => track(EVENTS.GITHUB_CLICKED, { location: "hero" })}
+            link={"mailto:ankushkalra2@gmail.com"}
+            title="Email"
+          >
+            <Gmail />
           </SocialItem>
           <SocialItem
             onClick={() =>
@@ -29,20 +48,13 @@ const Introduction: React.FC<object> = () => {
           >
             <Document />
           </SocialItem>
-          <SocialItem
-            onClick={() => track(EVENTS.GITHUB_CLICKED, { location: "hero" })}
-            link={"https://www.github.com/ankushkalra"}
-            title="Github"
-          >
-            <Github />
-          </SocialItem>
         </div>
       </div>
       <div className={styles.about}>
         <p>
           Hi there! I'm Ankush, and I like turning complex workflows into
-          experiences that feel simple. I'm a frontend engineer with 9 years of
-          experience building{" "}
+          experiences that feel simple. I'm a full stack engineer with{" "}
+          <b>9 years</b> of experience building{" "}
           <b>
             high-traffic, data-intensive products with React, TypeScript and
             Node.js

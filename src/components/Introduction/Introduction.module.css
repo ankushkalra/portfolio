@@ -19,6 +19,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 10px;
 }
 
 .title {
@@ -58,7 +59,7 @@
 
 .social-items-grid {
   display: grid;
-  grid-template-columns: repeat(3, var(--spacing-extra-large));
+  grid-template-columns: repeat(4, var(--spacing-extra-large));
   gap: var(--spacing-small);
   margin-bottom: 20px;
 }

@@ -11,13 +11,21 @@ const SocialItem = ({
   title: string;
   onClick?: () => void;
 }) => {
+  const isMailTo = link.startsWith("mailto");
+
+  const blankLinkProps = isMailTo
+    ? {}
+    : {
+      target: "_blank",
+      rel: "noopener noreferrer",
+    };
   return (
     <a
       href={link}
       onClick={onClick}
       title={title}
-      target="_blank"
-      rel="noopener noreferrer"
+      aria-label={title}
+      {...blankLinkProps}
     >
       {children}
     </a>
