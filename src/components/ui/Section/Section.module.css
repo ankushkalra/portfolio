@@ -1,6 +1,4 @@
 .section {
-  max-height: calc(100svh - 20px);
-  min-height: calc(100svh - 20px);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -8,4 +6,9 @@
   align-items: center;
   position: relative;
   padding-top: 20;
+
+  @media (--breakpoint-sm) {
+    max-height: calc(100svh - 20px);
+    min-height: calc(100svh - 20px);
+  }
 }

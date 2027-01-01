@@ -4,9 +4,71 @@ import Section from "~/src/components/ui/Section/Section";
 import Input from "../ui/Input/Input";
 import Button from "../ui/Button/Button";
 import SplitSection from "~/src/components/ui/SplitSection/SplitSection";
+import { useSubmitContactForm } from "~/src/api/contactFormApi";
+
+interface ContactFormState {
+  status: "idle" | "success" | "error";
+  statusMessage: string;
+  name: string;
+  email: string;
+  message: string;
+}
+
+const initialState: ContactFormState = {
+  status: "idle",
+  statusMessage: "",
+  name: "",
+  email: "",
+  message: "",
+};
 
 const ContactSection: React.FC = () => {
-  const [data, action, isPending] = useActionState(saveUser, undefined);
+  const { mutateAsync } = useSubmitContactForm();
+
+  async function handleContactAction(
+    _prevState: ContactFormState,
+    formData: FormData
+  ): Promise<ContactFormState> {
+    const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+
+    if (!name || !message || !email) {
+      return {
+        status: "error",
+        statusMessage: "Please fill all the required field to submit",
+        name,
+        email,
+        message,
+      };
+    }
+
+    try {
+      await mutateAsync({ name, email, message });
+      return {
+        status: "success",
+        statusMessage:
+          "Thanks for your message. I will get back to you shortly.",
+        name: "",
+        email: "",
+        message: "",
+      };
+    } catch (err) {
+      return {
+        status: "error",
+        statusMessage:
+          err instanceof Error ? err.message : "Something went wrong.",
+        name,
+        email,
+        message,
+      };
+    }
+  }
+
+  const [data, action, isPending] = useActionState(
+    handleContactAction,
+    initialState
+  );
   return (
     <Section>
       <SplitSection title="Get in Touch">
@@ -30,26 +92,28 @@ const ContactSection: React.FC = () => {
               name="name"
               type="text"
               autoComplete="name"
-              defaultValue=""
+              defaultValue={data.name}
             />
             <Input
               label="Email *"
               name="email"
               type="text"
               autoComplete="email"
-              defaultValue=""
+              defaultValue={data.email}
             />
             <Input
               label="Message *"
               name="message"
               type="textarea"
-              defaultValue=""
+              defaultValue={data.message}
             />
             <Button type="submit">Send</Button>
             {isPending && <span>Loading...</span>}
-            {data?.error && <span className={styles.error}>{data?.error}</span>}
-            {data?.message && (
-              <span className={styles.success}>{data?.message}</span>
+            {data?.status === "error" && (
+              <span className={styles.error}>{data?.statusMessage}</span>
+            )}
+            {data?.status === "success" && (
+              <span className={styles.success}>{data?.statusMessage}</span>
             )}
           </form>
         </div>
@@ -58,17 +122,4 @@ const ContactSection: React.FC = () => {
   );
 };
 
-async function saveUser(previousState: unknown, formData: FormData) {
-  const name = formData.get("name");
-  const email = formData.get("email");
-  const message = formData.get("message");
-
-  if (name === "" || message === "" || email === "") {
-    return { error: "Please fill all the required field to submit" };
-  }
-
-  return {
-    message: "Thanks for your message. I will get back to you shortly.",
-  };
-}
 export default ContactSection;

@@ -66,7 +66,7 @@ const Introduction: React.FC<object> = () => {
         <p>
           Currently, I'm a <b>Senior Software Engineer at EPAM Systems</b>,
           where I've built the frontend for Uber's <b>AI training platform</b>,
-          used by over <b>88,000 people every month</b>. I own
+          used by over <b>88,000 people every month</b>. I own{" "}
           <b>frontend architecture</b> for its complex workflows, partner with
           product managers and designers, and mentor junior engineers. I'm also
           a <b>Claude Certified Architect</b>, and I'm exploring LLM-powered
